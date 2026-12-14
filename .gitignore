@@ -1,0 +1,19 @@
+# .NET build and publish outputs
+[Bb]in/
+[Oo]bj/
+/dist/
+/artifacts/
+
+# Artwork extracted from a local benchmark copy
+/reference-art/
+
+# Python environments and caches
+.venv/
+__pycache__/
+.ruff_cache/
+*.py[cod]
+
+# Local IDE settings
+.vs/
+*.user
+*.suo

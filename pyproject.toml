@@ -1,0 +1,17 @@
+# Settings for the Python tools and tests. The project is built with the .NET SDK; this file
+# only configures static analysis.
+
+[tool.pyright]
+# The tests and several tools import helper modules from tools/ (paths, launcher_resources).
+extraPaths = ["tools"]
+# Type declarations for dependencies that do not ship them.
+stubPath = "tools/typings"
+# Build outputs keep stale copies of ui.py; the defaults are listed again because this replaces them.
+exclude = ["**/node_modules", "**/__pycache__", "**/.*", "**/bin", "**/obj", "dist", "artifacts", "reference-art"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "W", "F"]
+

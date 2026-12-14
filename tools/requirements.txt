@@ -1,0 +1,8 @@
+# Asset preparation environment verified with Python 3.14 on Windows x64.
+Pillow==12.2.0
+numpy==2.5.0
+opencv-python==4.13.0.92
+uharfbuzz==0.57.0
+freetype-py==2.5.1
+fonttools==4.64.0
+dnfile==0.18.0

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>modificador-evercold-benchmark-win-x64</AssemblyName>
+    <AssemblyTitle>$(Product)</AssemblyTitle>
+    <ApplicationIcon>../../assets/branding/icon.ico</ApplicationIcon>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Core/EvercoldBenchmarkPatcher.Core.csproj" />
+    <EmbeddedResource Include="../../assets/branding/icon.ico" LogicalName="WindowIcon" />
+    <EmbeddedResource Include="../../assets/branding/buymeacoffee.png" LogicalName="SupportIcon" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+# Preserve binary assets and the exact bytes of embedded or third-party files.
+*.png binary
+*.ttf binary
+*.otf binary
+*.rtf -text -whitespace
+assets/data/catalog.json text eol=crlf
+*.tsv text eol=lf whitespace=-blank-at-eol
+assets/reference/** -text
+assets/fonts/*-OFL.txt -text -whitespace
+licenses/** -text -whitespace

@@ -1,0 +1,29 @@
+Asset	ES
+btcharactercreation	Seleccionar o crear un personaje
+btconfig	Cambiar ajustes
+btlicense	Licencias de terceros
+btrule	Acuerdo de licencia
+btsave	Guardar puntuación
+btstart	Iniciar
+btshop	Comprar el juego
+btpromo	Visitar la\nweb oficial
+btfreetrial	Prueba\ngratuita
+lblanguage	Idioma
+lbloop	En bucle
+lbshare	Compartir resultados
+lbperformance	RENDIMIENTO:
+score	PUNTUACIÓN:
+loadingtime	TIEMPOS DE CARGA POR ESCENA
+feverlow	¡SUERTE!
+feverhigh	¡TODO SIETES!
+spec_1	MÁXIMO
+spec_2	ALTO (SOBREMESA)
+spec_3	ALTO (PORTÁTIL)
+spec_4	ESTÁNDAR (SOBREMESA)
+spec_5	ESTÁNDAR (PORTÁTIL)
+spec_6	PERFIL 1
+spec_7	PERFIL 2
+spec_8	PERFIL 3
+spec_9	PERSONALIZADO
+spec_11	MIS AJUSTES
+looptext	En bucle no se calcula la puntuación debido al límite de fotogramas.

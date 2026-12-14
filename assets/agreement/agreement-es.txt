@@ -1,0 +1,56 @@
+PRUEBA DE RENDIMIENTO DE FINAL FANTASY XIV: EVERCOLD
+ACUERDO DE LICENCIA DEL SOFTWARE
+
+Traducción no oficial del acuerdo original para el Reino Unido. El documento original está disponible al elegir «English (UK)».
+
+IMPORTANTE. LEA ATENTAMENTE ESTE ACUERDO DE LICENCIA DEL SOFTWARE (EL «ACUERDO») ANTES DE INSTALAR EL SOFTWARE OFICIAL DE LA PRUEBA DE RENDIMIENTO DE FINAL FANTASY XIV: EVERCOLD (EL «SOFTWARE DE LA PRUEBA»).
+
+AL PULSAR «ACEPTAR», QUEDA AUTORIZADO A INSTALAR EL SOFTWARE DE LA PRUEBA EN SU ORDENADOR PERSONAL Y A UTILIZARLO CON ARREGLO A LAS CONDICIONES DE ESTE ACUERDO. SI NO ESTÁ CONFORME CON EL ACUERDO, PULSE «RECHAZAR». SI PULSA «ACEPTAR», SE ENTENDERÁ QUE ACEPTA TODAS LAS CONDICIONES DE ESTE ACUERDO.
+
+PRESTE ESPECIAL ATENCIÓN A LAS DISPOSICIONES SOBRE LIMITACIÓN DE RESPONSABILIDAD QUE FIGURAN MÁS ADELANTE.
+
+LICENCIA
+Todos los derechos de autor sobre el software de la prueba seguirán perteneciendo a SQUARE ENIX LIMITED o a sus sociedades vinculadas (el «Licenciante»).
+El Licenciante le concede una licencia de uso del software de la prueba que es intransferible, revocable y no exclusiva. En ningún caso el Licenciante le vende ni le transmite el software de la prueba.
+Puede instalar y utilizar el software de la prueba en un ordenador personal de su propiedad (el «Ordenador»).
+Solo puede usar el software de la prueba para comprobar el rendimiento en el Ordenador de la versión para Windows de FINAL FANTASY XIV o de una expansión de FINAL FANTASY XIV, según corresponda. Quedan excluidos todos los demás fines, incluido el uso comercial.
+Queda prohibido descompilar, desensamblar, someter a ingeniería inversa o traducir el software de la prueba.
+
+EXCLUSIÓN DE GARANTÍAS
+EL LICENCIANTE NO GARANTIZA QUE EL SOFTWARE DE LA PRUEBA PUEDA EJECUTARSE O FUNCIONE EN CUALQUIER CIRCUNSTANCIA. EL LICENCIANTE PODRÁ MODIFICAR EL SOFTWARE DE LA PRUEBA EN CUALQUIER MOMENTO SIN AVISO PREVIO.
+EL LICENCIANTE LE PROPORCIONA EL SOFTWARE DE LA PRUEBA GRATUITAMENTE Y TAL CUAL. EN LA MÁXIMA MEDIDA EN QUE LO PERMITA LA LEY, EL LICENCIANTE EXCLUYE EXPRESAMENTE TODA GARANTÍA SOBRE EL SOFTWARE DE LA PRUEBA Y SOBRE EL RESULTADO QUE SE OBTENGA AL UTILIZARLO (EL «RESULTADO»), YA SEA EXPRESA, IMPLÍCITA O LEGAL. ESTA EXCLUSIÓN COMPRENDE, ENTRE OTRAS, LAS GARANTÍAS IMPLÍCITAS DE EXACTITUD, PERFECCIÓN, COMERCIABILIDAD, IDONEIDAD PARA UN FIN CONCRETO Y FIABILIDAD.
+EL SOFTWARE DE LA PRUEBA NO EVALÚA EL RENDIMIENTO GENERAL DEL ORDENADOR.
+SI UTILIZA EL RESULTADO DE LA PRUEBA PARA COMPRAR O RECONFIGURAR EL ORDENADOR, LO HARÁ POR SU CUENTA Y RIESGO.
+
+LIMITACIÓN DE RESPONSABILIDAD
+EL LICENCIANTE NO RESPONDERÁ FRENTE A USTED POR LOS DAÑOS QUE DERIVEN DEL USO DEL SOFTWARE DE LA PRUEBA O GUARDEN RELACIÓN CON ÉL.
+AUNQUE SE DECLARE AL LICENCIANTE RESPONSABLE DEL DAÑO CON ARREGLO A LAS LEYES DEL REINO UNIDO O DE OTRO TERRITORIO, SU RESPONSABILIDAD MÁXIMA FRENTE A USTED NO SUPERARÁ EL IMPORTE TOTAL DE LOS DAÑOS DIRECTOS, NORMALES Y REALES DERIVADOS DEL USO DEL SOFTWARE DE LA PRUEBA O RELACIONADOS CON ÉL. EN NINGÚN CASO EL LICENCIANTE RESPONDERÁ POR DAÑOS INDIRECTOS, PUNITIVOS, ESPECIALES, INCIDENTALES O CONSECUENCIALES, AUNQUE CONOZCA LA POSIBILIDAD DE QUE SE PRODUZCAN.
+ADEMÁS, EN NINGÚN CASO TENDRÁ DERECHO A OBTENER UNA ORDEN JUDICIAL NI A IMPEDIR, RESTRINGIR O INTERFERIR DE OTRO MODO EN LA ACTIVIDAD DEL LICENCIANTE NI EN LA DISTRIBUCIÓN, EL FUNCIONAMIENTO, EL DESARROLLO O EL RENDIMIENTO DEL SOFTWARE DE LA PRUEBA O DE CUALQUIER PRODUCTO RELACIONADO, INCLUIDO FINAL FANTASY XIV.
+NINGUNA DISPOSICIÓN DE ESTE ACUERDO LIMITARÁ NI EXCLUIRÁ LA RESPONSABILIDAD DEL LICENCIANTE POR MUERTE O LESIONES PERSONALES CAUSADAS POR NEGLIGENCIA EN LA MEDIDA EN QUE DICHA EXCLUSIÓN O LIMITACIÓN SEA ILÍCITA, INAPLICABLE O NULA CON ARREGLO A LA LEGISLACIÓN APLICABLE.
+
+EXTINCIÓN
+El Licenciante podrá dar por terminado el acuerdo sin previo aviso, por ejemplo, retirando el software de la distribución o publicando actualizaciones, o mediante ambas medidas. Cuando termine el acuerdo, deberá desinstalar por completo el software de la prueba del Ordenador y destruir todas sus copias.
+
+TRATAMIENTO DE LA INFORMACIÓN PERSONAL
+Los datos que permitan identificarle y los demás datos personales que facilite al utilizar el software de la prueba estarán sujetos al aviso de privacidad aplicable a su región. Puede consultarlo en https://square-enix-games.com/en_GB/documents/privacy. El aviso contiene información importante sobre cómo recopilamos y utilizamos los datos que nos facilita. Al pulsar «Aceptar», reconoce haber leído y comprendido el aviso de privacidad.
+
+OTRAS DISPOSICIONES
+La legislación de Inglaterra regirá este acuerdo y se aplicará a su interpretación y ejecución, con independencia de sus normas sobre conflicto de leyes.
+Si se declara inválida o inaplicable alguna disposición de este acuerdo, las demás conservarán plena validez y seguirán siendo exigibles.
+El Licenciante y usted aceptan de forma irrevocable la jurisdicción exclusiva de los tribunales ingleses para cualquier procedimiento, demanda o acción que derive de este acuerdo o guarde relación con él.
+
+AUSENCIA DE RENUNCIA
+Si el Licenciante renuncia a aplicar un término, disposición o condición de este acuerdo en una o varias ocasiones, ya sea mediante su conducta o de otro modo, tal renuncia no se considerará ni se interpretará como una renuncia posterior o continuada a ese término, disposición o condición, ni como una renuncia a cualquier otro término, disposición o condición del acuerdo. El hecho de que el Licenciante no ejerza sus derechos o acciones, o se demore en ejercerlos, tampoco constituirá una renuncia.
+
+ADVERTENCIA
+El funcionamiento del software de la prueba no está garantizado en todos los sistemas. Puede que no funcione en su ordenador por problemas como la incompatibilidad con el hardware o con otros programas.
+
+Superar la prueba tampoco garantiza que FINAL FANTASY XIV o una expansión de FINAL FANTASY XIV, según corresponda, funcionen en su ordenador.
+
+El Licenciante no será responsable de las pérdidas o daños que cause este software.
+
+Asegúrese de haber leído y comprendido estas advertencias antes de utilizar el software.
+
+SQUARE ENIX LIMITED es una sociedad inscrita en Inglaterra y Gales con el número 01804186 y domicilio social en 240 Blackfriars Road, Londres SE1 8NW, Inglaterra.
+
+Actualizado el 1 de diciembre de 2026.

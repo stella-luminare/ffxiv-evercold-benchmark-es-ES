@@ -1,0 +1,17 @@
+# Keeps the pinned workflow actions and the Python tool versions up to date.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
+  - package-ecosystem: pip
+    directory: /tools
+    schedule:
+      interval: monthly
+    groups:
+      python-tools:
+        patterns: ["*"]
